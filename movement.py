@@ -18,15 +18,15 @@ def detect_position(pitch, roll):
 
 	if abs(roll) <= NEUTRAL_THRESHOLD:
 		if pitch >= TILT_THRESHOLD:
-			return "forward"
+			return "left"
 		if pitch <= -TILT_THRESHOLD:
-			return "backwards"
+			return "right"
 
 	if abs (pitch) <= NEUTRAL_THRESHOLD:
 		if roll >= TILT_THRESHOLD:
-			return "right"
+			return "backwards"
 		if roll <= -TILT_THRESHOLD:
-			return "left"
+			return "forward"
 	return None
 
 if __name__ == "__main__":
